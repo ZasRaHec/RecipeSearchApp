@@ -1,0 +1,22 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_sort_favorites"
+        android:title="Сортировать"
+        android:icon="@drawable/ic_sort"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_view_history"
+        android:title="История"
+        android:icon="@drawable/ic_history"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_clear_favorites"
+        android:title="Очистить избранное"
+        android:icon="@drawable/ic_clear"
+        app:showAsAction="never" />
+
+</menu>

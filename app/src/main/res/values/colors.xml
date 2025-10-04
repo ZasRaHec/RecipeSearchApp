@@ -1,0 +1,41 @@
+<resources>
+    <!-- Основные цвета приложения -->
+    <color name="colorPrimary">#FF6B35</color>          <!-- Оранжевый - основной -->
+    <color name="colorPrimaryDark">#E55A2B</color>      <!-- Темнее оранжевый -->
+    <color name="colorAccent">#FFA94D</color>           <!-- Светлый оранжевый - акцент -->
+
+    <!-- Дополнительные цвета -->
+    <color name="colorSecondary">#4ECDC4</color>        <!-- Бирюзовый -->
+    <color name="colorSecondaryDark">#3DB5AD</color>    <!-- Темная бирюза -->
+
+    <!-- Фоновые цвета -->
+    <color name="background_color">#F7F7F7</color>      <!-- Светло-серый фон -->
+    <color name="background_white">#FFFFFF</color>       <!-- Белый -->
+    <color name="background_card">#FFFFFF</color>        <!-- Цвет карточек -->
+
+    <!-- Текстовые цвета -->
+    <color name="text_primary">#2C3E50</color>          <!-- Темно-серый для основного текста -->
+    <color name="text_secondary">#7F8C8D</color>        <!-- Серый для второстепенного текста -->
+    <color name="text_hint">#BDC3C7</color>             <!-- Светло-серый для подсказок -->
+    <color name="text_white">#FFFFFF</color>            <!-- Белый текст -->
+
+    <!-- Цвета для состояний -->
+    <color name="success_color">#2ECC71</color>         <!-- Зеленый - успех -->
+    <color name="error_color">#E74C3C</color>           <!-- Красный - ошибка -->
+    <color name="warning_color">#F39C12</color>         <!-- Желтый - предупреждение -->
+    <color name="info_color">#3498DB</color>            <!-- Синий - информация -->
+
+    <!-- Цвета для сложности рецептов -->
+    <color name="difficulty_easy">#2ECC71</color>       <!-- Зеленый - легко -->
+    <color name="difficulty_medium">#F39C12</color>     <!-- Оранжевый - средне -->
+    <color name="difficulty_hard">#E74C3C</color>       <!-- Красный - сложно -->
+
+    <!-- Цвета для иконок и элементов -->
+    <color name="favorite_color">#E74C3C</color>        <!-- Красный для избранного -->
+    <color name="divider_color">#ECEFF1</color>         <!-- Цвет разделителей -->
+    <color name="shadow_color">#1A000000</color>        <!-- Тень -->
+
+    <!-- Прозрачные цвета -->
+    <color name="transparent">#00000000</color>
+    <color name="semi_transparent">#80000000</color>
+</resources>

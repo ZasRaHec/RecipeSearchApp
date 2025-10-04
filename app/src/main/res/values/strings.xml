@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">RecipeFinder</string>
+
+    <!-- Авторизация -->
+    <string name="login">Вход</string>
+    <string name="register">Регистрация</string>
+    <string name="username">Имя пользователя</string>
+    <string name="email">Email</string>
+    <string name="password">Пароль</string>
+    <string name="confirm_password">Подтвердите пароль</string>
+
+    <!-- Главный экран -->
+    <string name="search_recipes">Поиск рецептов</string>
+    <string name="available_ingredients">Доступные ингредиенты</string>
+    <string name="find_recipes">Найти рецепты</string>
+
+    <!-- Рецепты -->
+    <string name="cooking_time">Время приготовления</string>
+    <string name="difficulty">Сложность</string>
+    <string name="ingredients">Ингредиенты</string>
+    <string name="instructions">Инструкция</string>
+
+    <!-- История -->
+    <string name="history">История</string>
+    <string name="recent_recipes">Недавние рецепты</string>
+
+    <!-- Общие -->
+    <string name="cancel">Отмена</string>
+    <string name="ok">ОК</string>
+    <string name="error">Ошибка</string>
+    <string name="loading">Загрузка...</string>
+</resources>
